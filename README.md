@@ -57,16 +57,11 @@ lensa-teks/
 
 Gunakan pencahayaan yang cukup dan pastikan teks terlihat tajam.
 
-## 🗺️ Rencana Pengembangan
-
-- [ ] Unduh hasil sebagai file `.txt`
-- [ ] Dukungan PDF
-- [ ] Pra-pemrosesan gambar untuk foto yang buram
-
 ## 👨‍💻 Pembuat
 
-**Muhammad Faris**, [@Faris-IT](https://github.com/Faris-IT)
+- **Muhammad Faris**, [@Faris-IT](https://github.com/Faris-IT)
+- **Darell Nugraha Putra Argasari**, [@DarellNug](https://github.com/DarellNug)
 
 ## 📄 Lisensi
 
-[MIT](LICENSE)
+Proyek ini dibuat untuk keperluan pembelajaran.

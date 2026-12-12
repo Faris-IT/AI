@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" font-family="Segoe UI,Arial,sans-serif">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#312e81"/></linearGradient></defs>
+<rect width="1200" height="300" rx="20" fill="url(#g)"/>
+<g stroke="#22d3ee" stroke-width="8" fill="none" stroke-linecap="round"><path d="M90 110V80h30M240 80h30v30M270 190v30h-30M120 220H90v-30"/></g>
+<g stroke="#e2e8f0" stroke-width="10" stroke-linecap="round"><path d="M125 120h110M125 150h80M125 180h100"/></g>
+<text x="330" y="150" font-size="84" font-weight="700" fill="#fff">LensaTeks</text>
+<text x="334" y="205" font-size="30" fill="#a5f3fc">Foto atau unggah gambar, ambil teksnya.</text>
+</svg>

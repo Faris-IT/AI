@@ -1,21 +1,20 @@
-# app.py - VERSI PALING AMAN
+# LensaTeks - ekstrak teks dari gambar dengan PaddleOCR
 import streamlit as st
 import numpy as np
 from PIL import Image
 from paddleocr import PaddleOCR
-import pyperclip
 import time
 import warnings
 warnings.filterwarnings('ignore')
 
 # Konfigurasi halaman
 st.set_page_config(
-    page_title="Text Extractor",
+    page_title="LensaTeks",
     page_icon="🔍",
     layout="wide"
 )
 
-st.title("🔍 Text Extractor - Google Lens Sederhana")
+st.title("🔍 LensaTeks - Google Lens Sederhana")
 st.markdown("Ambil teks dari kamera dan salin ke clipboard")
 
 # Load OCR dengan caching
@@ -46,7 +45,6 @@ with st.sidebar:
     confidence_threshold = st.slider(
         "Confidence threshold:", 0.0, 1.0, 0.5, 0.05
     )
-    st.info("CPU: AMD Athlon Silver | RAM: 10GB")
 
 # Dua kolom
 col1, col2 = st.columns(2)
@@ -80,7 +78,7 @@ with col2:
                 start = time.time()
                 
                 # Konversi ke numpy
-                img_np = np.array(image)
+                img_np = np.array(image.convert("RGB"))
                 
                 # OCR Proses
                 with st.spinner("Memproses..."):
@@ -100,11 +98,8 @@ with col2:
                 if extracted:
                     teks_hasil = "\n".join(extracted)
                     st.success(f"✅ {len(extracted)} baris teks ditemukan ({waktu:.1f} detik)")
-                    st.text_area("Hasil:", teks_hasil, height=300)
-                    
-                    if st.button("📋 Salin"):
-                        pyperclip.copy(teks_hasil)
-                        st.toast("Teks disalin!", icon="✅")
+                    # st.code punya tombol salin bawaan (ikon di pojok kanan atas)
+                    st.code(teks_hasil, language=None)
                 else:
                     st.warning("Tidak ada teks terdeteksi")
                     

@@ -7,8 +7,13 @@
 ![Python](https://img.shields.io/badge/Python-3.10-3776AB?logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)
 ![PaddleOCR](https://img.shields.io/badge/PaddleOCR-2.x-0062B0)
-![License](https://img.shields.io/badge/License-MIT-green)
 
+</div>
+
+## 🖼️ Tampilan
+
+<div align="center">
+  <img src="assets/tampilan.png" alt="Tampilan aplikasi LensaTeks" width="100%">
 </div>
 
 ## ✨ Fitur
@@ -50,7 +55,9 @@ lensa-teks/
 ├── app.py             # Aplikasi utama
 ├── optimasi.py        # Opsional: pengaturan thread untuk CPU AMD
 ├── requirements.txt
-└── assets/banner.svg
+└── assets/
+    ├── banner.svg
+    └── tampilan.png
 ```
 
 ## 💡 Tips
